@@ -19,7 +19,7 @@ Treat its controls as prompts for product-specific judgment, not universal defau
 | Source | Discovery lane | Verify before adoption |
 | --- | --- | --- |
 | [21st.dev](https://21st.dev/) | shadcn-compatible component discovery | author and component license; marketplace previews are separately restricted; dependencies, semantics, and maintenance |
-| [Watermelon UI](https://ui.watermelon.sh/) | broad React components and dashboard ideas | consistency, focus, narrow layout, and source fit per component |
+| [Watermelon UI source](https://github.com/WatermelonCorp/watermelon-platform) | broad React components and dashboard ideas | consistency, focus, narrow layout, and source fit per component; official gallery `ui.watermelon.sh` was unreachable in the 2026-12-26 check |
 | [Skiper UI](https://skiper-ui.com/) | uncommon interactions and signature motion | free/paid terms, keyboard path, and reduced-motion fallback |
 | [React Bits](https://www.reactbits.dev/) | text, background, cursor, and interaction motion | no component resale or redistribution; GPU cost, interruption, and static fallback |
 | [Uiverse](https://uiverse.io/) | community microinteractions across several stacks | exact element terms and provenance; semantics, state completeness, and responsive behavior |

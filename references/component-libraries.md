@@ -16,7 +16,7 @@ These are implementation catalogs. Evaluate individual components; do not import
 | Reference | Best for | Source / terms | Watch |
 | --- | --- | --- | --- |
 | [shadcn/ui](https://ui.shadcn.com/) | open-code distribution and local component ownership | [shadcn-ui/ui](https://github.com/shadcn-ui/ui), MIT | copied source becomes product-owned; replace default tokens and compositions deliberately |
-| [Watermelon UI](https://ui.watermelon.sh/) | broad React component and dashboard exploration | [WatermelonCorp/watermelon-platform](https://github.com/WatermelonCorp/watermelon-platform), MIT | breadth is not consistency; audit semantics, dependencies, focus, narrow layouts, and motion per component |
+| [Watermelon UI source](https://github.com/WatermelonCorp/watermelon-platform) | broad React component and dashboard exploration | official platform repository, MIT | breadth is not consistency; audit semantics, dependencies, focus, narrow layouts, and motion per component |
 | [Skiper UI](https://skiper-ui.com/) | uncommon shadcn-compatible interactions and signature moments | free and paid registry items coexist | verify exact terms, dependencies, keyboard path, and reduced-motion fallback |
 | [React Bits](https://www.reactbits.dev/) | animated text, backgrounds, cursors, and interaction prototypes | [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits), commercial end-product use allowed; no selling, sublicensing, or redistributing components | effects can compete with content and increase GPU or motion cost; ship a static fallback |
 | [Uiverse](https://uiverse.io/) | community HTML/CSS, Tailwind, React, and Figma microinteraction exploration | verify the exact community element; the [uiverse-io/galaxy](https://github.com/uiverse-io/galaxy) repository license is not blanket permission for every submission | community quality varies; rebuild semantics, states, tokens, focus, and responsive behavior |
@@ -45,5 +45,7 @@ These are implementation catalogs. Evaluate individual components; do not import
 | a full analytics/dashboard composition | Tremor Blocks |
 | a rare portfolio signature interaction | Motion Primitives, Skiper UI, or React Bits |
 | broad visual ideation | Watermelon UI, Uiverse, or 21st.dev |
+
+Watermelon UI's official gallery remains `ui.watermelon.sh`; the latest hosted link check and the 2026-12-26 local DNS lookup could not reach it. Use the verified official source repository for discovery until gallery connectivity is restored; this is not evidence that the project has been discontinued.
 
 Never combine multiple catalogs merely because each demo is attractive. Pick the smallest source that solves the identified job, then translate it into the product’s own tokens and component grammar.
