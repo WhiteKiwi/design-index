@@ -100,8 +100,9 @@ references:
     name: Watermelon UI
     category: library
     tier: inspiration
-    url: https://ui.watermelon.sh/
+    url: https://github.com/WatermelonCorp/watermelon-platform
     repository: https://github.com/WatermelonCorp/watermelon-platform
+    last_verified: 2026-12-26
     license: MIT
     reuse: permitted
     best_for: Broad modern React component exploration
